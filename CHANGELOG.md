@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.8.5](https://github.com/Kohulan/ChemAudit/compare/v1.8.4...v1.8.5) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump dompurify, minimatch, http-proxy-middleware, terser and ws ([c6ff637](https://github.com/Kohulan/ChemAudit/commit/c6ff637573d687cc63dbef6f44d56ff153e786c3))
+* **deps:** bump dompurify, minimatch, http-proxy-middleware, terser and ws ([ca2c33a](https://github.com/Kohulan/ChemAudit/commit/ca2c33a92e736d0c929fddfaa1f206e62d940cfc))
+* **deps:** move frontend to eslint 10 with flat config to drop glob 7 ([cdb2d02](https://github.com/Kohulan/ChemAudit/commit/cdb2d02a5da1290bc9d534760a34446509b27f3b))
+* **deps:** move frontend to eslint 10 with flat config to drop glob 7 ([67a1901](https://github.com/Kohulan/ChemAudit/commit/67a19011e27b8f169555c2c61ce2a7df8c982f08))
+* **deps:** move frontend to eslint 10 with flat config to drop glob 7 ([985460d](https://github.com/Kohulan/ChemAudit/commit/985460d0d14e7303a6eec0b10d27bc49f98eddd5))
+
 ## [1.8.4](https://github.com/Kohulan/ChemAudit/compare/v1.8.3...v1.8.4) (2026-12-01)
 
 
