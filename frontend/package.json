@@ -19,7 +19,7 @@
     "axios": "^1.20.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.0",
-    "dompurify": "^3.4.16",
+    "dompurify": "^3.5.0",
     "framer-motion": "^11.18.2",
     "gsap": "^3.15.0",
     "idb": "^8.0.3",
@@ -59,7 +59,7 @@
   },
   "overrides": {
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.10"
     },
     "brace-expansion": ">=5.0.12",
     "esbuild": "^0.28.1",
@@ -67,7 +67,7 @@
     "js-yaml": ">=5.4.1",
     "postcss": "$postcss",
     "postcss-selector-parser": "^7.1.6",
-    "ws": ">=8.20.1"
+    "ws": ">=8.23.0"
   },
   "engines": {
     "node": ">=22.22.0"
