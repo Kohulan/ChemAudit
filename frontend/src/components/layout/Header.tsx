@@ -191,7 +191,7 @@ function NavDropdown({
   };
 
   const handleLeave = () => {
-    tooltipTimeoutRef.current && clearTimeout(tooltipTimeoutRef.current);
+    if (tooltipTimeoutRef.current) clearTimeout(tooltipTimeoutRef.current);
     setTooltipVisible(false);
     const groupKey = `group:${group.label}`;
     timeoutRef.current = setTimeout(() => {
@@ -483,7 +483,7 @@ export function Header() {
               onMouseLeave={() => {
                 setHoveredNav(null);
                 setHoveredTooltip(null);
-                tooltipTimerRef.current && clearTimeout(tooltipTimerRef.current);
+                if (tooltipTimerRef.current) clearTimeout(tooltipTimerRef.current);
               }}
             >
               {/* Single sliding focus pill — never unmounts/remounts per item */}
@@ -533,11 +533,11 @@ export function Header() {
                     to={item.to}
                     onMouseEnter={() => {
                       setHoveredNav(item.to);
-                      tooltipTimerRef.current && clearTimeout(tooltipTimerRef.current);
+                      if (tooltipTimerRef.current) clearTimeout(tooltipTimerRef.current);
                       tooltipTimerRef.current = setTimeout(() => setHoveredTooltip(item.to), 500);
                     }}
                     onMouseLeave={() => {
-                      tooltipTimerRef.current && clearTimeout(tooltipTimerRef.current);
+                      if (tooltipTimerRef.current) clearTimeout(tooltipTimerRef.current);
                       setHoveredTooltip(null);
                     }}
                     className="relative"
