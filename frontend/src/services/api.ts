@@ -653,7 +653,7 @@ export const batchApi = {
             row_count_estimate: rowCountEstimate,
             file_size_mb: Math.round(fileSizeMb * 100) / 100,
           });
-        } catch (err) {
+        } catch {
           reject(new Error('Failed to parse file'));
         }
       };
@@ -740,7 +740,7 @@ export const batchApi = {
           const newFile = new File([blob], outputName, { type: 'text/csv' });
 
           resolve(newFile);
-        } catch (err) {
+        } catch {
           reject(new Error('Failed to process file'));
         }
       };
